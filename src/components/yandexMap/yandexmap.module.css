@@ -1,0 +1,9 @@
+.section {
+    width: 1120px;
+    margin: 100px auto 0px;
+}
+
+.map {
+    width: inherit;
+    height: 700px;
+}

@@ -1,0 +1,41 @@
+[
+    {
+        "src": "../src/img/MansBags/MBag1.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansBags/MBag2.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansBags/MBag3.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansBags/MBag4.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansBags/MBag5.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansBags/MBag6.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansBags/MBag7.png",
+        "price": "100$"
+    },
+    {
+        "src": "../src/img/MansBags/MBag8.png",
+        "price": "100$"
+    }
+
+]

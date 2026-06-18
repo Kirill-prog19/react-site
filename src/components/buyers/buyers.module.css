@@ -1,0 +1,11 @@
+.container {
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container__img {
+    height: 400px;
+    width: 270px;
+}

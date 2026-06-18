@@ -1,0 +1,14 @@
+.container {
+    display: flex;
+    margin: 0 auto 100px;
+    width: 1120px;
+    justify-content: space-between;
+}
+
+.left {
+    position: relative;
+}
+
+.right {
+    position: relative;
+}

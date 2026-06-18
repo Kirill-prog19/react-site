@@ -1,0 +1,15 @@
+/* .typeofleather__container {
+    height: 400px;
+} */
+
+.leatherPictures {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 400px;
+}
+
+.leatherPictures img {
+    height: 300px;
+    width: 200px;
+}

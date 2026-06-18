@@ -1,0 +1,41 @@
+[
+    {
+        "src": "../src/img/MansJackets/MJacket1.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansJackets/MJacket2.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansJackets/MJacket3.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansJackets/MJacket4.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansJackets/MJacket5.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansJackets/MJacket6.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansJackets/MJacket7.png",
+        "price": "100$"
+    },
+    {
+        "src": "../src/img/MansJackets/MJacket8.png",
+        "price": "100$"
+    }
+
+]

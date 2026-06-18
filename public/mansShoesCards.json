@@ -1,0 +1,34 @@
+[
+    {
+        "src": "../src/img/MansShoes/MShoes1.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansShoes/MShoes2.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansShoes/MShoes3.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansShoes/MShoes4.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansShoes/MShoes5.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/MansShoes/MShoes6.png",
+        "price": "100$"
+    }
+
+
+
+]

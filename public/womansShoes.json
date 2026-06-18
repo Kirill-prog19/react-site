@@ -1,0 +1,27 @@
+[
+    {
+        "src": "../src/img/WomansShoes/WShoes1.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansShoes/WShoes2.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansShoes/WShoes3.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansShoes/WShoes4.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansShoes/WShoes5.png",
+        "price": "100$"
+    }
+
+]

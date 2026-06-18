@@ -1,0 +1,20 @@
+.pageContainer {
+    margin: 0 auto;
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    width: 1200px;
+    background-color: black;
+    
+}
+
+.cardsContainer {
+    
+    display: flex;
+    gap: 10px;
+    width: 1000px;
+    background-color: #ffb3b3;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    margin-top: 50px;
+} 

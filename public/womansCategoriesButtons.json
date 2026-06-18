@@ -1,0 +1,22 @@
+[
+    {
+        "address": "/womansJackets",
+        "backgroundColor": "blue",
+        "text": "Jackets"
+    },
+    {
+        "address": "/womansShoes",
+        "backgroundColor": "green",
+        "text": "Shoes"
+    },
+    {
+        "address": "/womansBags",
+        "backgroundColor": "red",
+        "text": "Bags"
+    },
+    {
+        "address": "/womansPants",
+        "backgroundColor": "gray",
+        "text": "Pants"
+    }
+]

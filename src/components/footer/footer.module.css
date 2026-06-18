@@ -1,0 +1,27 @@
+/* .footer {
+    height: var(--footer-height);
+    background-color: var(--footer-background);
+} */
+
+/* .footer {
+    position: relative;
+} */
+
+
+
+/* .footer img {
+    position: relative;
+    z-index: -100;
+} */
+
+/* .block {
+    position: absolute;
+    z-index: 100;
+    top: 200px;
+    left: 800px;
+    width: 400px;
+    height: 500px;
+    border-radius: 25px;
+    background-color: #171a1d;
+    box-shadow: 10px 10px 100px 0px #424246;
+} */

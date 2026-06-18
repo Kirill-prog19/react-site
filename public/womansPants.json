@@ -1,0 +1,41 @@
+[
+    {
+        "src": "../src/img/WomansPants/WPants1.jpeg",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansPants/WPants2.jpeg",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansPants/WPants3.jpeg",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansPants/WPants4.jpeg",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansPants/WPants5.jpeg",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansPants/WPants6.jpeg",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansPants/WPants7.jpeg",
+        "price": "100$"
+    },
+    {
+        "src": "../src/img/WomansPants/WPants8.jpeg",
+        "price": "100$"
+    }
+
+]

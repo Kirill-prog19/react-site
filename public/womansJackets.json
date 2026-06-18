@@ -1,0 +1,51 @@
+[
+    {
+        "src": "../src/img/WomansJackets/WJacket1.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket2.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket3.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket4.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket5.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket6.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket7.png",
+        "price": "100$"
+    },
+    {
+        "src": "../src/img/WomansJackets/WJacket8.png",
+        "price": "100$"
+    },
+
+    {
+        "src": "../src/img/WomansJackets/WJacket9.png",
+        "price": "100$"
+    },
+    
+    {
+        "src": "../src/img/WomansJackets/WJacket10.png",
+        "price": "100$"
+    }
+
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "address": "/mansJackets",
+        "backgroundColor": "rgb(255 255 255 / 0.5)",
+        "text": "Jackets"
+    },
+    {
+        "address": "/mansShoes",
+        "backgroundColor": "rgb(255 255 255 / 0.5)",
+        "text": "Shoes"
+    },
+    {
+        "address": "/mansBags",
+        "backgroundColor": "rgb(255 255 255 / 0.5)",
+        "text": "Bags"
+    },
+    {
+        "address": "/mansPants",
+        "backgroundColor": "rgb(255 255 255 / 0.5)",
+        "text": "Pants"
+    }
+]

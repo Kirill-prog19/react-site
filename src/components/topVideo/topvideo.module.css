@@ -1,0 +1,18 @@
+.topvideoContainer {
+    position: relative;
+    height: calc(100vh - 100px); /* На всю высоту экрана */
+    overflow: hidden;
+}
+
+.topvideoContainer video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover; /* Ключевое свойство: видео заполняет контейнер, обрезая лишнее */
+    z-index: -1; /* Убираем видео на задний план */
+}

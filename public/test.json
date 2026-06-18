@@ -1,0 +1,54 @@
+[
+    {
+        "src": "/backpack.jpeg",
+        "text": "our Backpack",
+        "price": "149$"
+    },
+    {
+        "src": "/mansJacket.jpeg",
+        "text": "our Jacket",
+        "price": "499$"
+    },
+
+    {
+        "src": "/shoes.jpeg",
+        "text": "our Shoes",
+        "price": "249$"
+    },
+    {
+        "src": "/belt.jpeg",
+        "text": "our Belts",
+        "price": "99$"
+    },
+    {
+        "src": "/shoes.jpeg",
+        "text": "our Shoes",
+        "price": "249$"
+    },
+    {
+        "src": "/belt.jpeg",
+        "text": "our Belts",
+        "price": "99$"
+    },
+    {
+        "src": "/shoes.jpeg",
+        "text": "our Shoes",
+        "price": "249$"
+    },
+    {
+        "src": "/belt.jpeg",
+        "text": "our Belts",
+        "price": "99$"
+    },
+    {
+        "src": "/shoes.jpeg",
+        "text": "our Shoes",
+        "price": "249$"
+    },
+    {
+        "src": "/belt.jpeg",
+        "text": "our Belts",
+        "price": "99$"
+    }
+
+]

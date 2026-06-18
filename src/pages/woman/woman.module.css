@@ -1,0 +1,17 @@
+.section {
+    height: auto;
+    display: flex;
+    align-items: center;
+    
+    
+}
+
+.container {
+    width: 1120px;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 150px;
+    margin-bottom: 100px;
+    gap: 40px;
+    flex-wrap: wrap;
+}

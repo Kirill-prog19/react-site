@@ -1,0 +1,8 @@
+.container {
+    display: flex;
+    width: 985px;
+    margin: 100px auto;
+    gap: 30px;
+    row-gap: 50px;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,74 @@
+.header {
+    position: fixed;
+    z-index: 1000;
+    top: 10px;
+    width: 81%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 50px;
+    
+    height: var(--header-height);
+}
+
+.headerInner {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 50px;
+    height: inherit;
+    background-color: var(--header-background);
+    align-items: center;
+}
+
+.headerNav {
+    position: absolute;
+    right: 70%;
+    transform: translateX(70%);
+    /* background-color: rgb(255 255 255 / 0.3); */
+    padding: 10px;
+    /* border-radius: 40px; */
+}
+
+.navItems {
+    /* list-style: none;
+    padding: 0;
+    margin: 0; */
+    display: flex;
+    /* font-family: 'Arial'; */
+    column-gap: 30px;
+}
+
+.navItems li a, li button{
+    display: block;
+    padding: 10px;
+    color: var(--white);
+}
+
+/* a {
+    display: block;
+    padding: 10px;
+    color: var(--white);
+} */
+
+.navItems li {
+    border-radius: 15px;
+    border: 1px solid var(--white);
+}
+
+.headerInnerRight {
+    display: flex;
+    align-items: center;
+    column-gap: 70px;
+}
+
+.inputContainer {
+    position: relative;
+}
+
+.searchInput {
+    width: 250px;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+
+

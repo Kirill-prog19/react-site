@@ -1,0 +1,9 @@
+.aboutContainer {
+    width: 1120px;
+    display: flex;
+    margin: 0 auto;
+}
+
+.aboutText {
+    width: 500px
+}

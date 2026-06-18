@@ -1,0 +1,9 @@
+.section {
+    padding-top: 100px;
+}
+.container {
+    height: 500px;
+    width: 1120px;
+    margin: 0 auto;
+    background-color: #000000;
+}

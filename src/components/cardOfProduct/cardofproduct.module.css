@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    position: relative;
+    width: 250px;
+    height: 330px;
+    /* box-shadow: 5px 3px 10px #525252; */
+    justify-content: center;
+    background-color: #e8e8e8;
+}
+
+.price {
+
+    /* display: inline-block; */
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+
+}
+
